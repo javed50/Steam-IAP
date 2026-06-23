@@ -1,0 +1,13 @@
+{
+  "name": "com.professor.steamplayfabiap",
+  "version": "1.0.0",
+  "displayName": "Steam PlayFab IAP",
+  "description": "Steam microtransactions via PlayFab for Unity VR games.",
+  "unity": "6000.0.57f1",
+  "author": {
+    "name": "Professor",
+    "email": "abdullahrajpoot5740@gmail.com",
+    "url": "https://github.com/javed50"
+  },
+  "dependencies": {}
+}
